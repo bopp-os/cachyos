@@ -3911,7 +3911,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:33.491644+00:00"
+    "fetched_at": "2026-12-07T22:07:23.153619+00:00"
   },
   "cachyos-hooks": {
     "history": {
@@ -6179,7 +6179,7 @@
     "interval": "monthly",
     "avg_days": 23,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.492374+00:00"
+    "fetched_at": "2026-12-07T22:07:23.154574+00:00"
   },
   "dav1d": {
     "history": {
@@ -6476,7 +6476,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:33.492536+00:00"
+    "fetched_at": "2026-12-07T22:07:23.154761+00:00"
   },
   "default-cursors": {
     "history": {
@@ -7226,7 +7226,7 @@
     "interval": "monthly",
     "avg_days": 27,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.492754+00:00"
+    "fetched_at": "2026-12-07T22:07:23.155039+00:00"
   },
   "double-conversion": {
     "history": {
@@ -9960,7 +9960,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:33.493395+00:00"
+    "fetched_at": "2026-12-07T22:07:23.155821+00:00"
   },
   "game-devices-udev": {
     "history": {
@@ -18210,7 +18210,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:33.495226+00:00"
+    "fetched_at": "2026-12-07T22:07:23.157987+00:00"
   },
   "jupiter-hw-support": {
     "history": {},
@@ -43251,7 +43251,7 @@
     "interval": "biweekly",
     "avg_days": 18.5,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.502231+00:00"
+    "fetched_at": "2026-12-07T22:07:23.166147+00:00"
   },
   "opentabletdriver": {
     "history": {},
@@ -48406,7 +48406,7 @@
     "interval": "monthly",
     "avg_days": 30.0,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.503482+00:00"
+    "fetched_at": "2026-12-07T22:07:23.167731+00:00"
   },
   "python-aiohttp": {
     "history": {
@@ -48464,7 +48464,7 @@
     "interval": "biweekly",
     "avg_days": 13.5,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.503569+00:00"
+    "fetched_at": "2026-12-07T22:07:23.167808+00:00"
   },
   "python-aiohttp-cors": {
     "history": {
@@ -48479,14 +48479,14 @@
     "interval": "quarterly",
     "avg_days": 61.5,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:33.503629+00:00"
+    "fetched_at": "2026-12-07T22:07:23.167875+00:00"
   },
   "python-aiohttp-jinja2": {
     "history": {},
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.024724+00:00"
+    "fetched_at": "2026-12-07T22:07:24.095184+00:00"
   },
   "python-aiosignal": {
     "history": {
@@ -48508,7 +48508,7 @@
     "interval": "quarterly",
     "avg_days": 113,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.034055+00:00"
+    "fetched_at": "2026-12-07T22:07:24.095730+00:00"
   },
   "python-annotated-types": {
     "history": {
@@ -49288,7 +49288,7 @@
     "interval": "biweekly",
     "avg_days": 21,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.104315+00:00"
+    "fetched_at": "2026-12-07T22:07:24.096193+00:00"
   },
   "python-defusedxml": {
     "history": {
@@ -49653,7 +49653,7 @@
     "interval": "quarterly",
     "avg_days": 89,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.110406+00:00"
+    "fetched_at": "2026-12-07T22:07:24.505740+00:00"
   },
   "python-gbinder": {
     "history": {
@@ -50202,7 +50202,7 @@
     "interval": "monthly",
     "avg_days": 0.0,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.110758+00:00"
+    "fetched_at": "2026-12-07T22:07:24.575964+00:00"
   },
   "python-lxml": {
     "history": {
@@ -50520,7 +50520,7 @@
     "interval": "monthly",
     "avg_days": 29,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.319793+00:00"
+    "fetched_at": "2026-12-07T22:07:24.662507+00:00"
   },
   "python-mutagen": {
     "history": {
@@ -51129,7 +51129,7 @@
     "interval": "quarterly",
     "avg_days": 59.0,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.345403+00:00"
+    "fetched_at": "2026-12-07T22:07:24.663002+00:00"
   },
   "python-protobuf": {
     "history": {
@@ -52818,7 +52818,7 @@
     "interval": "biweekly",
     "avg_days": 14.0,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.380560+00:00"
+    "fetched_at": "2026-12-07T22:07:24.695719+00:00"
   },
   "python-webencodings": {
     "history": {
@@ -52952,7 +52952,7 @@
     "interval": "quarterly",
     "avg_days": 108.5,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.381787+00:00"
+    "fetched_at": "2026-12-07T22:07:25.263624+00:00"
   },
   "python-xlib": {
     "history": {
@@ -53130,7 +53130,7 @@
     "interval": "quarterly",
     "avg_days": 76,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.497062+00:00"
+    "fetched_at": "2026-12-07T22:07:25.263907+00:00"
   },
   "python-zipp": {
     "history": {
@@ -56060,7 +56060,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.627342+00:00"
+    "fetched_at": "2026-12-07T22:07:25.265029+00:00"
   },
   "screen": {
     "history": {
@@ -56726,7 +56726,7 @@
     "interval": "weekly",
     "avg_days": 7,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.629082+00:00"
+    "fetched_at": "2026-12-07T22:07:25.347728+00:00"
   },
   "simple-scan": {
     "history": {
@@ -57896,14 +57896,14 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.861925+00:00"
+    "fetched_at": "2026-12-07T22:07:25.786657+00:00"
   },
   "steamdeck-dsp": {
     "history": {},
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.750118+00:00"
+    "fetched_at": "2026-12-07T22:07:25.562380+00:00"
   },
   "steamos-manager": {
     "history": {},
@@ -57924,7 +57924,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.872131+00:00"
+    "fetched_at": "2026-12-07T22:07:25.793091+00:00"
   },
   "sticky": {
     "history": {
@@ -59930,7 +59930,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-04T07:06:34.990409+00:00"
+    "fetched_at": "2026-12-07T22:07:26.023483+00:00"
   },
   "unp": {
     "history": {
@@ -66081,7 +66081,7 @@
     "interval": "biweekly",
     "avg_days": 0.0,
     "source": "ala",
-    "fetched_at": "2026-12-04T07:06:34.995562+00:00"
+    "fetched_at": "2026-12-07T22:07:26.097355+00:00"
   },
   "xf86-input-libinput": {
     "history": {
