@@ -46,10 +46,9 @@ RUN pacman -Rdd --noconfirm sddm-kcm sddm cachyos-themes-sddm || true && \
     systemctl enable plasmalogin.service && \
     systemctl enable cardwired.service
 
-# Application launcher icon: cachyos-kde-settings' default panel uses org.cachyos.hello (cachyos-hello is not
-# installed, so the button is blank). Use boppos-icon from boppos-artwork instead. Fails if the line moves.
-RUN sed -i 's/^icon=org\.cachyos\.hello$/icon=boppos-icon/' /etc/skel/.config/plasma-org.kde.plasma.desktop-appletsrc && \
-    grep -qx 'icon=boppos-icon' /etc/skel/.config/plasma-org.kde.plasma.desktop-appletsrc
+# Application launcher icon: cachyos-kde-settings' Look-and-Feel layout sets the Kickoff icon to /usr/share/icons/cachyos.svg. Use boppos-icon from boppos-artwork instead. Fails if the line moves.
+RUN sed -i 's|kickoff\.writeConfig("icon", "/usr/share/icons/cachyos\.svg")|kickoff.writeConfig("icon", "boppos-icon")|' /usr/share/plasma/look-and-feel/org.cachyos.desktop/contents/layouts/org.kde.plasma.desktop-layout.js && \
+    grep -qF 'kickoff.writeConfig("icon", "boppos-icon")' /usr/share/plasma/look-and-feel/org.cachyos.desktop/contents/layouts/org.kde.plasma.desktop-layout.js
 
 # Remove PackageKit backend for Discover to prevent crashes on our immutable OS
 RUN rm -f /usr/lib/qt6/plugins/discover/packagekit-backend.so
