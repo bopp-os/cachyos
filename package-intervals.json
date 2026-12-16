@@ -3915,7 +3915,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:37.370256+00:00"
+    "fetched_at": "2026-12-16T03:59:09.495540+00:00"
   },
   "cachyos-hooks": {
     "history": {
@@ -6191,7 +6191,7 @@
     "interval": "monthly",
     "avg_days": 23,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.371194+00:00"
+    "fetched_at": "2026-12-16T03:59:09.496327+00:00"
   },
   "dav1d": {
     "history": {
@@ -6489,7 +6489,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:37.371379+00:00"
+    "fetched_at": "2026-12-16T03:59:09.496473+00:00"
   },
   "default-cursors": {
     "history": {
@@ -7235,12 +7235,13 @@
       "10.0.14.sdk114-1": "2026-10-31T17:13:00+00:00",
       "10.0.8.sdk108-1": "2026-05-28T12:30:00+00:00",
       "10.0.9.sdk109-1": "2026-06-17T09:38:00+00:00",
-      "10.0.14.sdk114-2": "2026-11-07T07:45:00+00:00"
+      "10.0.14.sdk114-2": "2026-11-07T07:45:00+00:00",
+      "10.0.16.sdk116-1": "2026-12-13T21:53:00+00:00"
     },
     "interval": "monthly",
-    "avg_days": 27,
+    "avg_days": 27.5,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.371635+00:00"
+    "fetched_at": "2026-12-16T03:59:09.496692+00:00"
   },
   "double-conversion": {
     "history": {
@@ -9988,7 +9989,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:37.372421+00:00"
+    "fetched_at": "2026-12-16T03:59:09.497378+00:00"
   },
   "game-devices-udev": {
     "history": {
@@ -14795,7 +14796,6 @@
   },
   "gst-python": {
     "history": {
-      "1.26.0-2": "2025-03-24T05:57:00+00:00",
       "1.26.0-3": "2025-04-03T17:01:00+00:00",
       "1.26.0-4": "2025-04-21T22:34:00+00:00",
       "1.26.0-5": "2025-04-23T17:06:00+00:00",
@@ -14844,12 +14844,13 @@
       "1.28.9-1": "2026-11-08T04:26:00+00:00",
       "1.28.9-2": "2026-11-10T19:40:00+00:00",
       "1.28.9-3": "2026-11-16T19:01:00+00:00",
-      "1.28.10-1": "2026-12-11T03:04:00+00:00"
+      "1.28.10-1": "2026-12-11T03:04:00+00:00",
+      "1.28.10-2": "2026-12-14T19:25:00+00:00"
     },
     "interval": "biweekly",
-    "avg_days": 14,
+    "avg_days": 14.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.373704+00:00"
+    "fetched_at": "2026-12-16T03:59:09.498495+00:00"
   },
   "gst-thumbnailers": {
     "history": {
@@ -18310,7 +18311,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:37.374755+00:00"
+    "fetched_at": "2026-12-16T03:59:09.499396+00:00"
   },
   "jupiter-hw-support": {
     "history": {},
@@ -43266,7 +43267,7 @@
     "interval": "biweekly",
     "avg_days": 18.5,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.381726+00:00"
+    "fetched_at": "2026-12-16T03:59:09.505344+00:00"
   },
   "opentabletdriver": {
     "history": {},
@@ -48427,7 +48428,7 @@
     "interval": "monthly",
     "avg_days": 30.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.383162+00:00"
+    "fetched_at": "2026-12-16T03:59:09.506574+00:00"
   },
   "python-aiohttp": {
     "history": {
@@ -48485,7 +48486,7 @@
     "interval": "biweekly",
     "avg_days": 13.5,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.383235+00:00"
+    "fetched_at": "2026-12-16T03:59:09.506627+00:00"
   },
   "python-aiohttp-cors": {
     "history": {
@@ -48500,14 +48501,14 @@
     "interval": "quarterly",
     "avg_days": 61.5,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.965340+00:00"
+    "fetched_at": "2026-12-16T03:59:10.798870+00:00"
   },
   "python-aiohttp-jinja2": {
     "history": {},
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:37.967319+00:00"
+    "fetched_at": "2026-12-16T03:59:10.799189+00:00"
   },
   "python-aiosignal": {
     "history": {
@@ -48529,7 +48530,7 @@
     "interval": "quarterly",
     "avg_days": 113,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.967749+00:00"
+    "fetched_at": "2026-12-16T03:59:10.894667+00:00"
   },
   "python-annotated-types": {
     "history": {
@@ -49312,7 +49313,7 @@
     "interval": "biweekly",
     "avg_days": 21,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.968911+00:00"
+    "fetched_at": "2026-12-16T03:59:12.130252+00:00"
   },
   "python-defusedxml": {
     "history": {
@@ -49678,7 +49679,7 @@
     "interval": "quarterly",
     "avg_days": 89,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.969793+00:00"
+    "fetched_at": "2026-12-16T03:59:12.130633+00:00"
   },
   "python-gbinder": {
     "history": {
@@ -50228,7 +50229,7 @@
     "interval": "monthly",
     "avg_days": 0.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.971094+00:00"
+    "fetched_at": "2026-12-16T03:59:12.458517+00:00"
   },
   "python-lxml": {
     "history": {
@@ -50546,7 +50547,7 @@
     "interval": "monthly",
     "avg_days": 29,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.971328+00:00"
+    "fetched_at": "2026-12-16T03:59:12.606345+00:00"
   },
   "python-mutagen": {
     "history": {
@@ -51155,7 +51156,7 @@
     "interval": "quarterly",
     "avg_days": 59.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:37.973300+00:00"
+    "fetched_at": "2026-12-16T03:59:13.933156+00:00"
   },
   "python-protobuf": {
     "history": {
@@ -52846,7 +52847,7 @@
     "interval": "biweekly",
     "avg_days": 14.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:38.034376+00:00"
+    "fetched_at": "2026-12-16T03:59:14.189555+00:00"
   },
   "python-webencodings": {
     "history": {
@@ -52980,7 +52981,7 @@
     "interval": "quarterly",
     "avg_days": 108.5,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:38.034944+00:00"
+    "fetched_at": "2026-12-16T03:59:14.385488+00:00"
   },
   "python-xlib": {
     "history": {
@@ -53160,7 +53161,7 @@
     "interval": "quarterly",
     "avg_days": 76,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:38.058504+00:00"
+    "fetched_at": "2026-12-16T03:59:14.385924+00:00"
   },
   "python-zipp": {
     "history": {
@@ -56091,7 +56092,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:38.062286+00:00"
+    "fetched_at": "2026-12-16T03:59:14.387042+00:00"
   },
   "screen": {
     "history": {
@@ -56760,7 +56761,7 @@
     "interval": "weekly",
     "avg_days": 7,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:38.075248+00:00"
+    "fetched_at": "2026-12-16T03:59:14.387413+00:00"
   },
   "simple-scan": {
     "history": {
@@ -57930,14 +57931,14 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:38.109103+00:00"
+    "fetched_at": "2026-12-16T03:59:14.524681+00:00"
   },
   "steamdeck-dsp": {
     "history": {},
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:38.098377+00:00"
+    "fetched_at": "2026-12-16T03:59:14.524451+00:00"
   },
   "steamos-manager": {
     "history": {},
@@ -57958,7 +57959,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:38.186897+00:00"
+    "fetched_at": "2026-12-16T03:59:14.728094+00:00"
   },
   "sticky": {
     "history": {
@@ -59506,16 +59507,6 @@
     "source": "ala",
     "fetched_at": "2026-12-14T00:01:08.613334+00:00"
   },
-  "ttf-fira-sans": {
-    "history": {
-      "1:4.301-2": "2020-06-26T08:51:00+00:00",
-      "1:4.301-3": "2026-04-09T10:42:00+00:00"
-    },
-    "interval": "yearly",
-    "avg_days": 2113,
-    "source": "ala",
-    "fetched_at": "2026-12-14T00:01:08.631892+00:00"
-  },
   "ttf-hack": {
     "history": {
       "3.003-2": "2020-05-07T04:11:00+00:00",
@@ -59966,7 +59957,7 @@
     "interval": "daily",
     "avg_days": 0.0,
     "source": "ala_not_found",
-    "fetched_at": "2026-12-12T01:45:38.195414+00:00"
+    "fetched_at": "2026-12-16T03:59:15.108510+00:00"
   },
   "unp": {
     "history": {
@@ -66120,7 +66111,7 @@
     "interval": "monthly",
     "avg_days": 0.0,
     "source": "ala",
-    "fetched_at": "2026-12-12T01:45:38.202354+00:00"
+    "fetched_at": "2026-12-16T03:59:15.246796+00:00"
   },
   "xf86-input-libinput": {
     "history": {
