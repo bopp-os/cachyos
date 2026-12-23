@@ -26,8 +26,8 @@ This directory contains the automation, build, and maintenance scripts for BoppO
 - **`sign.sh`**: Signs built container image tags using `cosign` and exported keys.
 
 ### Utility & Data Scripts
-- **`generate-icons.py`**: Generates standard Freedesktop icon sizes (`16x16` through `512x512`) from a source PNG image and installs them into `files/base/usr/share/icons/hicolor/`.
+- **`generate-icons.py`**: Generates standard Freedesktop icon sizes (`16x16` through `512x512`) from a source PNG image and installs them into `files/base/usr/share/icons/hicolor/`. Needs Pillow (`pip install Pillow`), which is not in `requirements.txt`.
 - **`fetch-update-intervals.py`**: Helper utility to aggregate and compute recommended update intervals for system packages into `package-intervals.json`.
 - **`scrape-netinstall.py`**: Utility to scrape and inspect CachyOS Calamares netinstall package groups.
 - **`package-intervals.json`**: Data file mapping package paths/components to their update interval policies. Lives on the `data` branch (updated every other day by `update-intervals.yml`, before the scheduled builds); the build workflows and `just fetch-data` copy it here.
-- **`requirements.txt`**: Python dependencies required by utility scripts.
+- **`requirements.txt`**: Hash-pinned Python dependencies of the `update-intervals` workflow, compiled from `requirements.in`.
