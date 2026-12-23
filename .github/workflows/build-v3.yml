@@ -812,6 +812,19 @@ jobs:
           chmod +x scripts/scan-image-ioc.sh
           ./scripts/scan-image-ioc.sh "localhost/cachyos-${{ matrix.flavor }}:${{ env.DEFAULT_TAG }}"
 
+      - name: VAUR Check of Chaotic-AUR Packages (warn-only)
+        # Looks up the image's [chaotic-aur] packages on VAUR and warns about ones it rates unsafe. Never fails the build.
+        continue-on-error: true
+        run: |
+          LIST="$RUNNER_TEMP/chaotic-aur-packages-${{ matrix.flavor }}.txt"
+          CONTAINER_ID=$(podman create "localhost/cachyos-${{ matrix.flavor }}:${{ env.DEFAULT_TAG }}")
+          trap 'podman rm "$CONTAINER_ID" >/dev/null 2>&1 || true' EXIT
+          if podman cp "$CONTAINER_ID:/usr/share/boppos/chaotic-aur-packages.txt" "$LIST"; then
+            bash scripts/check-vaur.sh "$LIST" "cachyos-${{ matrix.flavor }}"
+          else
+            echo "::warning title=VAUR check::cachyos-${{ matrix.flavor }} has no Chaotic-AUR package list"
+          fi
+
       - name: Syft & Grype Vulnerability Scan
         run: |
           IMAGE_REF="localhost/cachyos-${{ matrix.flavor }}:${{ env.DEFAULT_TAG }}"
