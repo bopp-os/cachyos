@@ -150,6 +150,10 @@ fi
 build_xone() {
     fetch_kmod_src xone "$BUILD_WORK_DIR/xone" || return 1
 
+    # Linux 7.4 removed snd_card_free_on_error(). Fix from dlundqvist/xone (5c25ad8, in v0.6.0), not in the fork yet;
+    # it also builds on older kernels.
+    git -C "$BUILD_WORK_DIR/xone" apply "$SCRIPT_DIR/patches/xone-linux-7.4.patch" || return 1
+
     # xone sources carry a #VERSION# placeholder normally filled in by its install.sh
     local ver=${KMOD_VERSIONS[xone]}
     find "$BUILD_WORK_DIR/xone" -type f -name '*.c' -exec sed -i "s/#VERSION#/${ver#v}/" {} + || return 1
