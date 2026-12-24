@@ -2,8 +2,8 @@
 import urllib.request
 import yaml
 
-# The released ISO builds from cachyos-staging (cachyos-dev lags behind it; checked 2026-11-23)
-URL = "https://raw.githubusercontent.com/CachyOS/cachyos-calamares/cachyos-staging/src/modules/netinstall/netinstall.yaml"
+# cachyos-dev has the current package lists (cachyos-staging lags behind it; checked 2026-12-24)
+URL = "https://raw.githubusercontent.com/CachyOS/cachyos-calamares/cachyos-dev/src/modules/netinstall/netinstall.yaml"
 
 def print_group(group, indent=0):
     # Fallbacks in case a group is missing a name
