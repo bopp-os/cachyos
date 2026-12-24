@@ -29,15 +29,16 @@ declare -A KMOD_REPOS=(
 declare -A KMOD_COMMITS=(
     [nct6687d]="ec1030ba7acc32b36723af0c7c9c9aead5e57b54"  # 2026-10-19, PR #223 (remove-ec-io-lock)
     [it87]="bd7a566c8a60fe0308d67e26761e16260368191a"      # 2026-10-02, PR #140 (fix-bridge)
-    # 2026-03-15. Not the v0.5.7-ogc1 tag: that tag is older than the "remove wired support" commit.
-    [xone]="982cbcb019ae4d2bee5ae69385223409ee555c88"
+    # 2026-12-06, tag v0.5.8-ogc1. Does not build on Linux 7.4 by itself: build_kernel_modules.sh applies
+    # patches/xone-linux-7.4.patch. When a new pin already has that fix, delete the patch and the step.
+    [xone]="36a2a87d9d3604a8ee61f50d846cdb72d96c9f7a"
 )
 
 # Version string a module's build needs (xone fills its #VERSION# placeholder with it), in "git describe" form.
 declare -A KMOD_VERSIONS=(
     [nct6687d]="git-ec1030b"
     [it87]="git-bd7a566"
-    [xone]="v0.5.7-ogc1-11-g982cbcb"
+    [xone]="v0.5.8-ogc1"
 )
 
 # Fetches the pinned commit of repo module $1 into the new directory $2. Fails unless the checkout is that exact commit.
